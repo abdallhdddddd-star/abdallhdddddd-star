@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://portfolio-silk-ten-95.vercel.app">
-  <img src="https://wsrv.nl/?url=raw.githubusercontent.com/abdallhdddddd-star/abdallhdddddd-star/main/profile.jpg&w=300&h=300&fit=cover&a=top&mask=circle&output=png" width="250" alt="Abdallah Ahmed" />
+  <img src="./profile-animated.svg" width="280" alt="Abdallah Ahmed" />
 </a>
 
 # Abdallah Frontend
